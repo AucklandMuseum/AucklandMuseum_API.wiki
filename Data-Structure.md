@@ -1,5 +1,9 @@
 Data Structure Page  
 
+For Objects: https://collection-api.aucklandmuseum.com/api/v3/opacobjects/?query=
+
+For People: https://collection-api.aucklandmuseum.com/api/v3/opacpersons/?query=
+
 For Natural Science:   
 
 ```https://collection-api.aucklandmuseum.com/api/v3/opacobjects?view=label&facet=collection_area%3ANatural+Science```  
