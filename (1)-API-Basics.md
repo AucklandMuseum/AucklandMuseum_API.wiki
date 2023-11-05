@@ -26,9 +26,9 @@ Our API provides responses using the [JSON](http://www.w3schools.com/js/js_json_
 ## Parameters
 In order to use our API, you will need a basic understanding of how HTTP, HyperText Transfer Protocol, requests work. These requests are made from one point to another over a network, and return data in a JSON (JavaScript Object Notation) format, using parameters.
 
-Header parameters are included in the request header, and typically relate to authorisation. As our API is for open use of the public, you do not need to worry about this. Path parameters determine the location of the endpoint, and this will be relevant when determining whether Objects opacobjects or Persons opacpersons will be the endpoint of your choice. Typically path parameters are followed by /
+Header parameters are included in the request header, and typically relate to authorisation. As our API is for open use of the public, you do not need to worry about this. Path parameters determine the location of the endpoint, and this will be relevant when determining whether Objects opacobjects or Persons opacpersons will be the endpoint of your choice. Typically path parameters are followed by ``/``
 
-Finally, path parameters can be followed by query string parameters. Query String parameters are what will specify how results are filtered and displayed in your JSON output. These parameters typically come after ? In the HTTP request.
+Finally, path parameters can be followed by query string parameters. Query String parameters are what will specify how results are filtered and displayed in your JSON output. These parameters typically come after ``?`` In the HTTP request.
 
 ## The Empty Search
 To begin with, the base url for the API is https://collection-api.aucklandmuseum.com/api/v3/
@@ -52,14 +52,14 @@ https://collection-api.aucklandmuseum.com/api/v3/opacobjects/7481
 
 Here you can see the same object on Collections Online, our online discovery platform that also utilises the Tāmaki Paenga Hira API: https://www.aucklandmuseum.com/collection/object/am_humanhistory-object-7481
 
-Notice the numbers at the end of the URL? [7481](https://collection-api.aucklandmuseum.com/api/v3/opacobjects/7481) is the ID of the object you're looking at, a unique number that we use to keep track of all of the collection records. Try changing it to other IDs you found from the Tāmaki Paenga Hira API to see these objects’ structured data.
+Notice the numbers at the end of the URL? ``7481`` is the ID of the object you're looking at, a unique number that we use to keep track of all of the collection records. Try changing it to other IDs you found from the Tāmaki Paenga Hira API to see these objects’ structured data.
 
-If you wished to search our entire collection for vases, you could search using this query string parameter: ?query=
+If you wished to search our entire collection for vases, you could search using this query string parameter: ``?query=``
 
 https://collection-api.aucklandmuseum.com/api/v3/opacobjects?query=vase
 
-In the same way you can search for an object through Collections Online on our [website](https://www.aucklandmuseum.com/discover/collections/search?query=), you can do this on our API too by adding a query string search /search/?query=   onto the base url for our API https://collection-api.aucklandmuseum.com/api/v3/
+In the same way you can search for an object through Collections Online on our [website](https://www.aucklandmuseum.com/discover/collections/search?query=), you can do this on our API too by adding a query string search ``/search/?query=`` onto the base url for our API https://collection-api.aucklandmuseum.com/api/v3/
 
-You might also want to limit your search to a particular API field, such as the title: /search/?query=vase&field=title
+You might also want to limit your search to a particular API field, such as the title: ``/search/?query=vase&field=title``
 
 Producing the json output for objects with 'vase' in their title, as evidenced below: https://collection-api.aucklandmuseum.com/api/v3/opacobjects?query=vase&field=title
