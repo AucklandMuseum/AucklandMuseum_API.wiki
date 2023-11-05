@@ -41,7 +41,11 @@ For Objects: https://collection-api.aucklandmuseum.com/api/v3/opacobjects/?query
 
 For People: https://collection-api.aucklandmuseum.com/api/v3/opacpersons/?query=
 
-We could also specify which Collection area we want, as an additional parameter attached to our query string: view=label&facet=collection_area%3A adding a collection area facet to search over within the objects dataset. You can view our collection areas within our data structure here.
+If we wished to specify which department we wanted to search within a collection area, we would use the query search perimeter: ``view=label&facet=department%3A{department name}``.
+
+We could also specify which Collection area we want, as an additional parameter attached to our query string: ``view=label&facet=collection_area%3A{collection area name}`` adding a collection area facet to search over within the objects dataset.
+
+Learn more about potential departments and collection areas to include in your search queries in our data structure section, [here](https://github.com/AucklandMuseum/_API/wiki/(2)-Data-Structure).
 
 By default, a search will only return the first 10 results. We learn how to change this [here](https://github.com/amcollections/APIDocs/wiki/API-Search/_edit#pagination)
 
