@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 For the past 160 years, our Curators, Collection Managers, and volunteers have been creating descriptions, classifications and taxonomies to catalogue and map object information within our collections. Over this time, we have amassed a huge amount of data, and metadata (data about data) regarding the 4 million + objects in our care.
 
 Digitisation projects, access initiatives, and rigorous data management have made Collections Online what it is today, and the ongoing work of our staff has resulted in an extensive digital collection available online. Our mission is to make this data accessible, useable and useful for researchers and members of the public who may have an interest in it.
@@ -13,22 +13,24 @@ Before you get started on your project, you'll need to read our API Terms and Co
 
 Keep in touch: we'd love to hear from you how you're using our data, or if you have any questions about our terms of use. Contact us by sending an [email,](https://www.aucklandmuseum.com/contact-us) or tag us on social media if you are building something public.
 
-[What is an API?](https://github.com/AucklandMuseum/_API/wiki/(1)-API-Basics#what-is-an-api)
+## What is an API?
 An Application Programming Interface is essentially a set of instructions that tells two pieces of software how to communicate with one other — allowing you to build an app or integrate your website into another, for example.
 
 If you have used [Collections Online](http://www.aucklandmuseum.com/collections) on our website, then you've already seen the API in action. When you put in keywords and hit enter, your browser makes a request to the API, which delivers the data as search results. With the API, you can bypass the website and send requests directly to the database that runs the website — this is particularly useful if you're a researcher or app developer.
 
-[Getting Started — JSON Viewer](https://github.com/AucklandMuseum/_API/wiki/(1)-API-Basics#getting-started--json-viewer)
+# Getting Started
+
+## JSON Viewer
 Our API provides responses using the [JSON](http://www.w3schools.com/js/js_json_intro.asp) data standard. In order to view the data that the API sends back, you'll need some way to look at JSON-formatted data. Most modern browsers — i.e., [Chrome](https://chrome.google.com/webstore/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh), [Safari](https://github.com/rfletcher/safari-json-formatter), and [Firefox](https://addons.mozilla.org/en-us/firefox/addon/jsonview/) — have extensions that can do this for you.
 
-[Parameters](https://github.com/AucklandMuseum/_API/wiki/(1)-API-Basics#parameters)
+## Parameters
 In order to use our API, you will need a basic understanding of how HTTP, HyperText Transfer Protocol, requests work. These requests are made from one point to another over a network, and return data in a JSON (JavaScript Object Notation) format, using parameters.
 
 Header parameters are included in the request header, and typically relate to authorisation. As our API is for open use of the public, you do not need to worry about this. Path parameters determine the location of the endpoint, and this will be relevant when determining whether Objects opacobjects or Persons opacpersons will be the endpoint of your choice. Typically path parameters are followed by /
 
 Finally, path parameters can be followed by query string parameters. Query String parameters are what will specify how results are filtered and displayed in your JSON output. These parameters typically come after ? In the HTTP request.
 
-[The Empty Search](https://github.com/AucklandMuseum/_API/wiki/(1)-API-Basics#the-empty-search)
+## The Empty Search
 To begin with, the base url for the API is https://collection-api.aucklandmuseum.com/api/v3/
 
 The most basic form of search API is the empty search, which doesn’t specify any query but simply returns all records. Currently our API has works off two separate datasets: Objects and People. Include the preferred dataset as a path parameter alongside the basic query string ?query= to conduct an empty search query.
@@ -43,7 +45,7 @@ We could also specify which Collection area we want, as an additional parameter 
 
 By default, a search will only return the first 10 results. We learn how to change this [here](https://github.com/amcollections/APIDocs/wiki/API-Search/_edit#pagination)
 
-[Looking at objects](https://github.com/AucklandMuseum/_API/wiki/(1)-API-Basics#looking-at-objects)
+## Looking at objects
 To get started, let's have a look at a vase in our applied arts collection:
 
 https://collection-api.aucklandmuseum.com/api/v3/opacobjects/7481
