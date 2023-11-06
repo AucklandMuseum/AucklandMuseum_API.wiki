@@ -62,21 +62,21 @@ In the json output, you will notice particular fields referenced with a value, s
 
 ```json
 {
-"identifier": "media_materials",
-"opacObjectFields": [
-{
-"value": "glass/inorganic material/AAT Materials"
-}
-]
-},
-{
-"identifier": "media_materials_description",
-"opacObjectFields": [
-{
-"value": "hot blown glass"
-}
-]
-},
+      "identifier": "media_materials",
+      "opacObjectFields": [
+        {
+          "value": "glass/inorganic material/AAT Materials"
+        }
+      ]
+    },
+    {
+      "identifier": "media_materials_description",
+      "opacObjectFields": [
+        {
+          "value": "hot blown glass"
+        }
+      ]
+    }
 ```
 
 If you wished to search our entire collection for items made our of glass you could include a query string parameter specifying ``?query=glass&field=media_materials`` or ``?query=hot%20blown%20glass&field=media_materials_description`` (notice that the spaces in "hot blown glass" are replaced with ``%20`` in our syntax)
