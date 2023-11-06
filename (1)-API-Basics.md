@@ -47,7 +47,6 @@ We could also specify which Collection area we want, as an additional parameter 
 
 Learn more about potential departments and collection areas to include in your search queries in our data structure section, [here](https://github.com/AucklandMuseum/_API/wiki/(2)-Data-Structure).
 
-By default, a search will only return the first 10 results. We learn how to change this [here](https://github.com/amcollections/APIDocs/wiki/API-Search/_edit#pagination)
 
 ## Looking at objects
 To get started, let's have a look at a vase in our applied arts collection:
@@ -91,3 +90,46 @@ You might also want to limit your search to a particular API field, such as the 
 
 Producing the json output for objects with 'vase' in their title, as evidenced below: https://collection-api.aucklandmuseum.com/api/v3/opacobjects?query=vase&field=title
 
+{
+"opacObjects": [
+{
+"opacObjectId": "15453"
+},
+{
+"opacObjectId": "10657"
+},
+{
+"opacObjectId": "9881"
+},
+{
+"opacObjectId": "10654"
+},
+{
+"opacObjectId": "3483"
+},
+{
+"opacObjectId": "16280"
+},
+{
+"opacObjectId": "89108"
+},
+{
+"opacObjectId": "15590"
+},
+{
+"opacObjectId": "91042"
+},
+{
+"opacObjectId": "11928"
+},
+{
+"opacObjectId": "2084"
+},
+{
+"opacObjectId": "12012"
+}
+],
+"totalObjects": 2118
+}
+
+By default, a search will only return a limited 'page' of results. We learn how to change this [here](https://github.com/amcollections/APIDocs/wiki/API-Search/_edit#pagination)
