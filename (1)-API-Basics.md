@@ -58,6 +58,29 @@ Here you can see the same object on Collections Online, our online discovery pla
 
 Notice the numbers at the end of the URL? ``7481`` is the ID of the object you're looking at, a unique number that we use to keep track of all of the collection records. Try changing it to other IDs you found from the Tāmaki Paenga Hira API to see these objects’ structured data.
 
+In the json output, you will notice particular fields referenced with a value, such as media/materials for instance: in this case, our vase is made of glass (or more specifically, hot blown glass). 
+
+```json
+{
+"identifier": "media_materials",
+"opacObjectFields": [
+{
+"value": "glass/inorganic material/AAT Materials"
+}
+]
+},
+{
+"identifier": "media_materials_description",
+"opacObjectFields": [
+{
+"value": "hot blown glass"
+}
+]
+},
+```
+
+If you wished to search our entire collection for items made our of glass you could include a query string parameter specifying ``?query=glass&field=media_materials`` or ``?query=hot%20blown%20glass&field=media_materials_description`` (notice that the spaces in "hot blown glass" are replaced with ``%20`` in our syntax)
+
 If you wished to search our entire collection for vases, you could search using this query string parameter: ``?query=``
 
 https://collection-api.aucklandmuseum.com/api/v3/opacobjects?query=vase
@@ -67,3 +90,4 @@ In the same way you can search for an object through Collections Online on our [
 You might also want to limit your search to a particular API field, such as the title: ``/search/?query=vase&field=title``
 
 Producing the json output for objects with 'vase' in their title, as evidenced below: https://collection-api.aucklandmuseum.com/api/v3/opacobjects?query=vase&field=title
+
