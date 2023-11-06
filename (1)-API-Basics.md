@@ -26,7 +26,7 @@ Our API provides responses using the [JSON](http://www.w3schools.com/js/js_json_
 ## Parameters
 In order to use our API, you will need a basic understanding of how HTTP, HyperText Transfer Protocol, requests work. These requests are made from one point to another over a network, and return data in a JSON (JavaScript Object Notation) format, using parameters.
 
-Header parameters are included in the request header, and typically relate to authorisation. As our API is for open use of the public, you do not need to worry about this. Path parameters determine the location of the endpoint, and this will be relevant when determining whether Objects opacobjects or Persons opacpersons will be the endpoint of your choice. Typically path parameters are followed by ``/``
+Header parameters are included in the request header, and typically relate to authorisation. As our API is for open use of the public, you do not need to worry about this. Path parameters determine the location of the endpoint, and this will be relevant when determining whether Objects ``opacobjects`` or Persons ``opacpersons`` will be the endpoint of your choice. Typically path parameters are followed by ``/``.
 
 Finally, path parameters can be followed by query string parameters. Query String parameters are what will specify how results are filtered and displayed in your JSON output. These parameters typically come after ``?`` In the HTTP request.
 
