@@ -38,7 +38,7 @@ If we wished to specify which department we wanted to search within a collection
 In some instances, a department may fall under the care of more than one collection area (ie; a manuscript that is both a Human History object, as well as a Documentary Heritage object) - these instances it will be available under the facet for the department without the need to specify collection area, but if you wished to narrow your results to only one specific collection area, that could be included as an additional facet in your query string parameter. 
  
  
-These endpoints provides data from the following 
+These endpoints provides data from the following, 
 
 **Natural Sciences** departments:  
 
