@@ -2,41 +2,22 @@
 
 The Auckland Museum API provided responses using the JSON data standard. In order to view the data that the API sends back you will need some way to view JSON data. We recommend you install a JSON viewer for your browser.
 
-<html>
-<body>
-<!--StartFragment-->
--- | -- 
-Chrome: [JSON View extension](https://chrome.google.com/webstore/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh)
-Firefox: [JSON View extension](https://addons.mozilla.org/en-us/firefox/addon/jsonview/)
-Safari: [JSON formatter extension](https://github.com/rfletcher/safari-json-formatter)
-<!--EndFragment-->
-</body>
-</html>
+| Browser | Extension |
+| --- | --- | 
+| Chrome | [JSON View extension](https://chrome.google.com/webstore/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh) | 
+| Firefox | [JSON View extension](https://addons.mozilla.org/en-us/firefox/addon/jsonview/) | 
+| Safari | [JSON formatter extension](https://github.com/rfletcher/safari-json-formatter) | 
+
 
 # Query string syntax
 
-<html>
-<body>
-<!--StartFragment-->
-
 syntax | usage | Example | link
--- | -- | -- | --
-%20 | Used in place of a gap in a string, ie; `` `` | Search for records containing Edmund Hillary | https://collection-api.aucklandmuseum.com/api/v3/opacobjects?query=edmund%20hillary |
-- | Must not be present | Search for ice axe and not Hillary | https://collection-api.aucklandmuseum.com/api/v3/opacobjects?query=ice%20axe%20-hillary
-
-<!--EndFragment-->
-</body>
-</html>
-
-- | Must not be present | Search for ice axe and not Hillary | https://collection-api.aucklandmuseum.com/api/v3/opacobjects?query=ice%20axe%20-hillary
-+ | Must be present | Search for Hillary, Nepal must be present | collection-api.aucklandmuseum.com/api/v3/opacobjects?query=hillary%20+nepal
-OR | Contains either search term | Search for both Hillary and Tenzing | https://collection-api.aucklandmuseum.com/api/v3/opacobjects?query=hillary%20or%20tenzing
-_missing_ | Field has no value | Results missing a Title field | http://api.aucklandmuseum.com/search/collectionsonline/_search?q=_missing_:dc_title
-_exists_ | Field must have a value | Results must contain the language field | http://api.aucklandmuseum.com/search/collectionsonline/_search?q=_exists_:language
-
-<!--EndFragment-->
-</body>
-</html>
+| --- | --- | --- | --- |
+| %20 | Used in place of a gap in a string, ie; `` `` | Search for records containing Edmund Hillary | https://collection-api.aucklandmuseum.com/api/v3/opacobjects?query=edmund%20hillary |
+| - | Must not be present | Search for ice axe and not Hillary | https://collection-api.aucklandmuseum.com/api/v3/opacobjects?query=ice%20axe%20-hillary | + | Must be present | Search for Hillary, Nepal must be present | collection-api.aucklandmuseum.com/api/v3/opacobjects?query=hillary%20+nepal
+OR | Contains either search term | Search for both Hillary and Tenzing | https://collection-api.aucklandmuseum.com/api/v3/opacobjects?query=hillary%20or%20tenzing |
+| has_images%3ANo | Images field satisfy ``false`` image boolean | Search for Hillary results that do not have any images associated https://collection-api.aucklandmuseum.com/api/v3/opacobjects?query=Hillary&view=label&facet=has_images%3ANo |
+has_images%3AYes | Images field  must satisfy ``postive`` image boolean | Results must contain the language field | http://api.aucklandmuseum.com/search/collectionsonline/_search?q=_exists_:language | 
 
 Due to the number of Person records in the system you may wish to add the following to the end of any general queries:
 
