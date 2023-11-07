@@ -2,9 +2,16 @@
 
 The Auckland Museum API provided responses using the JSON data standard. In order to view the data that the API sends back you will need some way to view JSON data. We recommend you install a JSON viewer for your browser.
 
+<html>
+<body>
+<!--StartFragment-->
+-- | -- 
 Chrome: [JSON View extension](https://chrome.google.com/webstore/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh)
 Firefox: [JSON View extension](https://addons.mozilla.org/en-us/firefox/addon/jsonview/)
 Safari: [JSON formatter extension](https://github.com/rfletcher/safari-json-formatter)
+<!--EndFragment-->
+</body>
+</html>
 
 # Query string syntax
 
