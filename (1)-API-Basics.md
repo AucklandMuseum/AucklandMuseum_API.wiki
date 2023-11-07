@@ -148,5 +148,3 @@ Producing the json output for objects with 'vase' in their title, as evidenced b
   "totalObjects": 2118
 }
 ```
-
-By default, a search will only return a limited 'page' of results. We learn how to change this [here](https://github.com/amcollections/APIDocs/wiki/API-Search/_edit#pagination)
