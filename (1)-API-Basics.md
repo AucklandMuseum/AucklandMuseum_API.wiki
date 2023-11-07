@@ -37,9 +37,17 @@ The most basic form of search API is the empty search, which doesn’t specify a
 
 With this in mind, we have two separate empty searches:
 
-For Objects: https://collection-api.aucklandmuseum.com/api/v3/opacobjects/?query=
+<html>
+<body>
+<!--StartFragment-->
 
-For People: https://collection-api.aucklandmuseum.com/api/v3/opacpersons/?query=
+dataset | path parameter
+-- | -- 
+For Objects | https://collection-api.aucklandmuseum.com/api/v3/opacobjects/?query=
+For People | https://collection-api.aucklandmuseum.com/api/v3/opacpersons/?query=
+<!--EndFragment-->
+</body>
+</html>
 
 If we wished to specify which department we wanted to search within a collection area, we would use the query search perimeter: ``view=label&facet=department%3A{department name}``.
 
@@ -48,7 +56,10 @@ We could also specify which Collection area we want, as an additional parameter 
 Learn more about potential departments and collection areas to include in your search queries in our data structure section, [here](https://github.com/AucklandMuseum/_API/wiki/(2)-Data-Structure).
 
 
-## Looking at objects
+# Looking at objects
+
+## Search query a specific object ID 
+
 To get started, let's have a look at a vase in our applied arts collection:
 
 https://collection-api.aucklandmuseum.com/api/v3/opacobjects/7481
@@ -57,7 +68,9 @@ Here you can see the same object on Collections Online, our online discovery pla
 
 Notice the numbers at the end of the URL? ``7481`` is the ID of the object you're looking at, a unique number that we use to keep track of all of the collection records. Try changing it to other IDs you found from the Tāmaki Paenga Hira API to see these objects’ structured data.
 
-In the json output, you will notice particular fields referenced with a value, such as media/materials for instance: in this case, our vase is made of glass (or more specifically, hot blown glass). 
+## Decoding the results 
+
+In the json output for our vase, you will notice particular fields referenced with a value, such as media/materials: in this case, our vase is made of glass (or more specifically, hot blown glass). 
 
 ```json
 {
@@ -77,16 +90,18 @@ In the json output, you will notice particular fields referenced with a value, s
       ]
     }
 ```
+Read more about fields usage for specific departments [here](https://github.com/AucklandMuseum/_API/wiki/(3)-Collection-Area-Guides-for-Field-Usage).
+
+## Search a keyword
+
+If you wished to search our entire collection for vases, you could search using this query string parameter: ``?query={keyword}``
+eg; https://collection-api.aucklandmuseum.com/api/v3/opacobjects?query=vase
 
 If you wished to search our entire collection for items made our of glass you could include a query string parameter specifying ``?query=glass&field=media_materials`` or ``?query=hot%20blown%20glass&field=media_materials_description`` (notice that the spaces in "hot blown glass" are replaced with ``%20`` in our syntax)
 
-If you wished to search our entire collection for vases, you could search using this query string parameter: ``?query=``
-
-https://collection-api.aucklandmuseum.com/api/v3/opacobjects?query=vase
-
 In the same way you can search for an object through Collections Online on our [website](https://www.aucklandmuseum.com/discover/collections/search?query=), you can do this on our API too by adding a query string search ``/search/?query=`` onto the base url for our API https://collection-api.aucklandmuseum.com/api/v3/
 
-You might also want to limit your search to a particular API field, such as the title: ``/search/?query=vase&field=title``
+You might also want to limit your search to a [particular API field](https://github.com/AucklandMuseum/_API/wiki/(3)-Collection-Area-Guides-for-Field-Usage), such as the title: ``/search/?query=vase&field=title``
 
 Producing the json output for objects with 'vase' in their title, as evidenced below: https://collection-api.aucklandmuseum.com/api/v3/opacobjects?query=vase&field=title
 
