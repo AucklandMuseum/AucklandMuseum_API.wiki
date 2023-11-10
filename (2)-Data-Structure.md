@@ -51,6 +51,8 @@ These endpoints provides data from the following,
 > ```Geology```  
 
 > ```Land+mammals``` 
+> 
+>```birds```
 >  
 
 > ```Marine```  
@@ -95,13 +97,7 @@ These endpoints provides data from the following,
 
 > ```Māori``` 
 
->   
 
-> ```Pictorial``` 
-
->   
-
-> ```Manuscripts``` 
 
   
 
@@ -120,15 +116,5 @@ and **Documentary Heritage** departments:
 > ```Museum+archives``` 
 
 > ```Art``` 
-
-> ```Reference+collection``` 
-
-> ```Documentary+heritage``` 
-
-> ```History``` 
-
-> ```Pictorial``` 
-
-> ```War History``` 
 
 
