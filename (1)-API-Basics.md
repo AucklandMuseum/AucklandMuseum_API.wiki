@@ -20,6 +20,9 @@ If you have used [Collections Online](http://www.aucklandmuseum.com/collections)
 
 # Getting Started
 
+## API Key
+To access our API you will need to make a one-off request for an API Key. Please request this via https://www.aucklandmuseum.com/contact-us. We would love to hear about your project if you would like to share the details with us, but this is not a mandatory requirement for API access. 
+
 ## JSON Viewer
 Our API provides responses using the [JSON](http://www.w3schools.com/js/js_json_intro.asp) data standard. In order to view the data that the API sends back, you'll need some way to look at JSON-formatted data. Most modern browsers — i.e., [Chrome](https://chrome.google.com/webstore/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh), [Safari](https://github.com/rfletcher/safari-json-formatter), and [Firefox](https://addons.mozilla.org/en-us/firefox/addon/jsonview/) — have extensions that can do this for you.
 
