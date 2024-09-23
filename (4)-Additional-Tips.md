@@ -19,6 +19,18 @@ OR | Contains either search term | Search for both Hillary and Tenzing | https:/
 | has_images%3ANo | Images field satisfy ``false`` image boolean | Search for Hillary results that do not have any images associated https://collection-api.aucklandmuseum.com/api/v3/opacobjects?query=Hillary&view=label&facet=has_images%3ANo |
 has_images%3AYes | Images field  must satisfy ``postive`` image boolean | Results must contain the language field | http://api.aucklandmuseum.com/search/collectionsonline/_search?q=_exists_:language | 
 
+# Pagination
+
+Although your query may return 13,654 results, by default our API browser is set to an offset value of 0 and a limit of 12. These are non-mandatory parameters in your string query, so you will be able to parse your query without needing to specify these values. 
+
+The ‘LIMIT’ clause is mainly used for restricting the number of records to be retrieved. The maximum allowed limit is 100.
+
+The ‘OFFSET’ clause is to specify the starting point within the result set, and will indicate where to begin returning results from based on their position within the query results. 
+
+The 'DIRECTION' clause is to specify whether this result set retrieved is in ascending order [asc] or descending order [desc]. The default value is ascending. 
+
+Note: for more details on different clauses available in structuring your string, please feel free to visit the documentation of our API provider: https://apidocs.browser.vernonsystems.com/#!/Object/get_opacobjects
+
 # How to find a record if you know the ID
 
 Your JSON output will give a list of IDs as part of your broad search query result, with more field information nested under each ID. These ID's can be tacked onto the URI to take your directly to the file path of the record, or alternatively could be placed at the end of the Collections Online URL to view the record as part of our collections online platform.
