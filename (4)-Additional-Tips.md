@@ -38,7 +38,7 @@ Your JSON output will give a list of IDs as part of your broad search query resu
 For example the record ID ``671988`` can be viewed as raw JSON 
 |Format | Example |
 |--|--|
-| Collections Online|https://aucklandmuseum.com/discover/collections/record/671988 |
+| Collections Online|https://www.aucklandmuseum.com/discover/collections/record/671988 |
 |Raw JSON |https://collection-publicapi.aucklandmuseum.com/api/v3/opacobjects/671988 | 
 
 
