@@ -21,7 +21,8 @@ If you have used [Collections Online](http://www.aucklandmuseum.com/collections)
 # Getting Started
 
 ## API Key
-To access our API you will need to make a one-off request for an API Key. Please request this via https://www.aucklandmuseum.com/contact-us. We would love to hear about your project if you would like to share the details with us, but this is not a mandatory requirement for API access. 
+
+If your project requires ongoing access to our API, or requires a large amount of queries, you will need to make a one-off request for an API Key. Please request this via https://www.aucklandmuseum.com/contact-us. We would love to hear about your project if you would like to share the details with us, but this is not a mandatory requirement for API access. 
 
 ## JSON Viewer
 Our API provides responses using the [JSON](http://www.w3schools.com/js/js_json_intro.asp) data standard. In order to view the data that the API sends back, you'll need some way to look at JSON-formatted data. Most modern browsers — i.e., [Chrome](https://chrome.google.com/webstore/detail/json-viewer/gbmdgpbipfallnflgajpaliibnhdgobh), [Safari](https://github.com/rfletcher/safari-json-formatter), and [Firefox](https://addons.mozilla.org/en-us/firefox/addon/jsonview/) — have extensions that can do this for you.
@@ -34,7 +35,7 @@ Header parameters are included in the request header, and typically relate to au
 Finally, path parameters can be followed by query string parameters. Query String parameters are what will specify how results are filtered and displayed in your JSON output. These parameters typically come after ``?`` In the HTTP request.
 
 ## The Empty Search
-To begin with, the base url for the API is https://collection-api.aucklandmuseum.com/api/v3/
+To begin with, the base url for the public version of our API is https://collection-publicapi.aucklandmuseum.com/api/v3/
 
 The most basic form of search API is the empty search, which doesn’t specify any query but simply returns all records. Currently our API has works off two separate datasets: Objects and People. Include the preferred dataset as a path parameter alongside the basic query string ?query= to conduct an empty search query.
 
@@ -46,8 +47,8 @@ With this in mind, we have two separate empty searches:
 
 dataset | path parameter
 -- | -- 
-For Objects | https://collection-api.aucklandmuseum.com/api/v3/opacobjects/?query=
-For People | https://collection-api.aucklandmuseum.com/api/v3/opacpersons/?query=
+For Objects | https://collection-publicapi.aucklandmuseum.com/api/v3/opacobjects/?query=
+For People | https://collection-publicapi.aucklandmuseum.com/api/v3/opacpersons/?query=
 <!--EndFragment-->
 </body>
 </html>
@@ -65,7 +66,7 @@ Learn more about potential departments and collection areas to include in your s
 
 To get started, let's have a look at a vase in our applied arts collection:
 
-https://collection-api.aucklandmuseum.com/api/v3/opacobjects/7481
+https://collection-publicapi.aucklandmuseum.com/api/v3/opacobjects/7481
 
 Here you can see the same object on Collections Online, our online discovery platform that also utilises the Tāmaki Paenga Hira API: https://www.aucklandmuseum.com/collection/object/am_humanhistory-object-7481
 
@@ -98,7 +99,7 @@ Read more about fields usage for specific departments [here](https://github.com/
 ## Search a keyword
 
 If you wished to search our entire collection for vases, you could search using this query string parameter: ``?query={keyword}``
-eg; https://collection-api.aucklandmuseum.com/api/v3/opacobjects?query=vase
+eg; https://collection-publicapi.aucklandmuseum.com/api/v3/opacobjects?query=vase
 
 If you wished to search our entire collection for items made our of glass you could include a query string parameter specifying ``?query=glass&field=media_materials`` or ``?query=hot%20blown%20glass&field=media_materials_description`` (notice that the spaces in "hot blown glass" are replaced with ``%20`` in our syntax)
 
@@ -106,7 +107,7 @@ In the same way you can search for an object through Collections Online on our [
 
 You might also want to limit your search to a [particular API field](https://github.com/AucklandMuseum/_API/wiki/(3)-Collection-Area-Guides-for-Field-Usage), such as the title: ``/search/?query=vase&field=title``
 
-Producing the json output for objects with 'vase' in their title, as evidenced below: https://collection-api.aucklandmuseum.com/api/v3/opacobjects?query=vase&field=title
+Producing the json output for objects with 'vase' in their title, as evidenced below: https://collection-publicapi.aucklandmuseum.com/api/v3/opacobjects?query=vase&field=title
 
 ```json
 {
