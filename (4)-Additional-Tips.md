@@ -13,10 +13,10 @@ The Auckland Museum API provided responses using the JSON data standard. In orde
 
 syntax | usage | Example | link
 | --- | --- | --- | --- |
-| %20 | Used in place of a gap in a string, ie; `` `` | Search for records containing Edmund Hillary | https://collection-api.aucklandmuseum.com/api/v3/opacobjects?query=edmund%20hillary |
-| - | Must not be present | Search for ice axe and not Hillary | https://collection-api.aucklandmuseum.com/api/v3/opacobjects?query=ice%20axe%20-hillary | + | Must be present | Search for Hillary, Nepal must be present | https://collection-api.aucklandmuseum.com/api/v3/opacobjects?query=hillary%20+nepal
-OR | Contains either search term | Search for both Hillary and Tenzing | https://collection-api.aucklandmuseum.com/api/v3/opacobjects?query=hillary%20or%20tenzing |
-| has_images%3ANo | Images field satisfy ``false`` image boolean | Search for Hillary results that do not have any images associated https://collection-api.aucklandmuseum.com/api/v3/opacobjects?query=Hillary&view=label&facet=has_images%3ANo |
+| %20 | Used in place of a gap in a string, ie; `` `` | Search for records containing Edmund Hillary | https://collection-publicapi.aucklandmuseum.com/api/v3/opacobjects?query=edmund%20hillary |
+| - | Must not be present | Search for ice axe and not Hillary | https://collection-publicapi.aucklandmuseum.com/api/v3/opacobjects?query=ice%20axe%20-hillary | + | Must be present | Search for Hillary, Nepal must be present | https://collection-publicapi.aucklandmuseum.com/api/v3/opacobjects?query=hillary%20+nepal
+OR | Contains either search term | Search for both Hillary and Tenzing | https://collection-publicapi.aucklandmuseum.com/api/v3/opacobjects?query=hillary%20or%20tenzing |
+| has_images%3ANo | Images field satisfy ``false`` image boolean | Search for Hillary results that do not have any images associated https://collection-publicapi.aucklandmuseum.com/api/v3/opacobjects?query=Hillary&view=label&facet=has_images%3ANo |
 has_images%3AYes | Images field  must satisfy ``postive`` image boolean | Results must contain the language field | http://api.aucklandmuseum.com/search/collectionsonline/_search?q=_exists_:language | 
 
 # Pagination
@@ -39,29 +39,29 @@ For example the record ID ``671988`` can be viewed as raw JSON
 |Format | Example |
 |--|--|
 | Collections Online|https://aucklandmuseum.com/discover/collections/record/671988 |
-|Raw JSON |https://collection-api.aucklandmuseum.com/api/v3/opacobjects/671988 | 
+|Raw JSON |https://collection-publicapi.aucklandmuseum.com/api/v3/opacobjects/671988 | 
 
 
 # Media 
 
 Currently, our API is unable to offer full resolution image download for the time being. Full resolution download of our images are available directly from the records, as an alternative measure, or if you are wanting a batch of images based on query parameters for your project please feel free to [get in touch with our team](https://www.aucklandmuseum.com/contact-us) to discuss ways that we can help you directly with your data needs. 
 
-However, if you wish to view a medium or small size of one of our images (ideal for thumbnails, etc), then simply append the record ID is our base URI as such ``https://collection-api.aucklandmuseum.com/api/v3/opacobjects/{record id}``and add a facet specifying image ID as part of your query string parameter ``?view=label&facet=imageID``
+However, if you wish to view a medium or small size of one of our images (ideal for thumbnails, etc), then simply append the record ID is our base URI as such ``https://collection-publicapi.aucklandmuseum.com/api/v3/opacobjects/{record id}``and add a facet specifying image ID as part of your query string parameter ``?view=label&facet=imageID``
 
-eg; https://collection-api.aucklandmuseum.com/api/v3/opacobjects/671988?view=label&facet=imageID
+eg; https://collection-publicapi.aucklandmuseum.com/api/v3/opacobjects/671988?view=label&facet=imageID
 
 ```json
 "imageId": "232518",
         "imageDerivatives": [
           {
             "identifier": "MEDIUM",
-            "url": "https://collection-api.aucklandmuseum.com/records/images/medium/2482/dde19beace33bd4c40d4b4fa64b2128fb9c60747.jpg",
+            "url": "https://collection-publicapi.aucklandmuseum.com/records/images/medium/2482/dde19beace33bd4c40d4b4fa64b2128fb9c60747.jpg",
             "width": "267",
             "height": "400"
           },
           {
             "identifier": "SMALL",
-            "url": "https://collection-api.aucklandmuseum.com/records/images/small/2482/dde19beace33bd4c40d4b4fa64b2128fb9c60747.jpg",
+            "url": "https://collection-publicapi.aucklandmuseum.com/records/images/small/2482/dde19beace33bd4c40d4b4fa64b2128fb9c60747.jpg",
             "width": "100",
             "height": "150"
           }
