@@ -2,9 +2,9 @@
 
 Our data in Collections Online is split into two primary datasets, Objects and People. The path parameters for each are as follows, 
 
-For _Objects_: ```https://collection-api.aucklandmuseum.com/api/v3/opacobjects/```
+For _Objects_: ```https://collection-publicapi.aucklandmuseum.com/api/v3/opacobjects/```
 
-For _People_: ```https://collection-api.aucklandmuseum.com/api/v3/opacpersons/```
+For _People_: ```https://collection-publicapi.aucklandmuseum.com/api/v3/opacpersons/```
 
 # Collection Areas
 
@@ -14,14 +14,14 @@ Tāmaki Paenga Hira's Data is split into three primary collection areas: Natural
 
 Auckland Museum protects and cares for approximately 1.5 million natural science specimens in collections that have been built over 150 years. The focus of the collections is northern New Zealand, but they also contain material from the rest of the country, the South West Pacific and other parts of the world.    
 
-```https://collection-api.aucklandmuseum.com/api/v3/opacobjects?view=label&facet=collection_area%3ANatural+Science```  
+```https://collection-publicapi.aucklandmuseum.com/api/v3/opacobjects?view=label&facet=collection_area%3ANatural+Science```  
   
 
 **Human History**
 
 Auckland Museum is kaitiaki for nearly 200,000 human history objects, in collections that have been developed and cared for over 150 years. This endpoint provides data from the following human history collections:   
 
-```https://collection-api.aucklandmuseum.com/api/v3/opacobjects?view=label&facet=collection_area%3AHuman+History```  
+```https://collection-publicapi.aucklandmuseum.com/api/v3/opacobjects?view=label&facet=collection_area%3AHuman+History```  
 
   
 
@@ -29,7 +29,7 @@ Auckland Museum is kaitiaki for nearly 200,000 human history objects, in collect
 
 The Documentary Heritage collection is an authoritative source of images depicting New Zealand and Pacific culture and history, including photographs, prints, drawings, posters and paintings. The photograph collection in particular is a major New Zealand collection. This endpoint provides data from the following documentary heritage collections: 
   
-```https://collection-api.aucklandmuseum.com/api/v3/opacobjects?view=label&facet=collection_area%3ADocumentary+Heritage``` 
+```https://collection-publicapi.aucklandmuseum.com/api/v3/opacobjects?view=label&facet=collection_area%3ADocumentary+Heritage``` 
 
 # Departments   
 
