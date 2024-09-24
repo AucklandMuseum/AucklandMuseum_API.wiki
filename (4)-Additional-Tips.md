@@ -16,7 +16,7 @@ syntax | usage | Example | link
 | %20 | Used in place of a gap in a string, ie; `` `` | Search for records containing Edmund Hillary | https://collection-publicapi.aucklandmuseum.com/api/v3/opacobjects?query=edmund%20hillary |
 | - | Must not be present | Search for ice axe and not Hillary | https://collection-publicapi.aucklandmuseum.com/api/v3/opacobjects?query=ice%20axe%20-hillary | + | Must be present | Search for Hillary, Nepal must be present | https://collection-publicapi.aucklandmuseum.com/api/v3/opacobjects?query=hillary%20+nepal
 OR | Contains either search term | Search for both Hillary and Tenzing | https://collection-publicapi.aucklandmuseum.com/api/v3/opacobjects?query=hillary%20or%20tenzing |
-| has_images%3AYes      _NB: 'No' could be used here as a value alternatively_ | Images field satisfy ``false`` image boolean | Search for Hillary results that do not have any images associated | https://collection-publicapi.aucklandmuseum.com/api/v3/opacobjects?query=Hillary&view=label&facet=has_images%3ANo |
+| has_images%3AYes _Note:'No' could be used here as a value alternatively_ | Images field satisfy ``false`` image boolean | Search for Hillary results that do not have any images associated | https://collection-publicapi.aucklandmuseum.com/api/v3/opacobjects?query=Hillary&view=label&facet=has_images%3ANo |
 
 
 # Pagination
